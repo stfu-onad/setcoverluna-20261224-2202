@@ -3,6 +3,9 @@
 [![make.fun bounty](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 [![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/stfu-onad/setcoverluna-20261224-2202/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 [![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/stfu-onad/setcoverluna-20261224-2202/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/stfu-onad/setcoverluna-20261224-2202/rank.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
+[![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/stfu-onad/setcoverluna-20261224-2202/reward.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
 
 `main.py` (Python standard library only) reads the single batch file in
 `/input` (or `$MAKEFUN_INPUT_DIR`), and writes one exact minimum cover
